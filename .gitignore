@@ -1,0 +1,15 @@
+# Python-generated files
+__pycache__/
+*.py[oc]
+build/
+dist/
+wheels/
+*.egg-info
+
+.venv
+.cache
+.env
+
+sonics_spotify_result.json
+spotify_liked_tracks.json
+spotify_playlists.json
